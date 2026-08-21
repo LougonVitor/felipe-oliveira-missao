@@ -106,7 +106,7 @@ export default function PartyMission() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <div className="section-tag mb-3">// 03 Outros pré-candidatos</div>
+            <div className="section-tag mb-3">// 03 Outros Candidatos</div>
             <h2 className="font-display font-black uppercase leading-[0.9] mb-3" style={{ fontSize: "clamp(32px,4vw,64px)" }}>
               Missão no{" "}
               <span style={{ color: "var(--yellow)" }}>Espírito Santo</span>.

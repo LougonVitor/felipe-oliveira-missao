@@ -158,7 +158,7 @@ export default function Hero() {
                 #BombeiroOliveira · {CANDIDATE.party}
               </div>
               <div className="absolute top-4 right-[-12px] bg-[var(--red)] text-white font-display font-black text-[10px] uppercase tracking-[0.18em] px-3 py-1.5 z-20">
-                Pré-candidato a Dep. Federal · ES
+                Candidato a Dep. Federal · ES
               </div>
             </div>
           </motion.div>

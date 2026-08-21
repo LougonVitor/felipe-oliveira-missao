@@ -1,7 +1,7 @@
 export const CANDIDATE = {
   fullName: "Felipe Oliveira dos Santos",
   nickname: "Bombeiro Oliveira",
-  role: "Pré-candidato a Deputado Federal",
+  role: "Candidato a Deputado Federal",
   state: "Espírito Santo",
   birth: "19 de janeiro de 1986",
   age: 40,
@@ -49,7 +49,7 @@ export const TRAJETORIA = [
   },
   {
     year: "Hoje",
-    title: "Pré-candidato a Deputado Federal",
+    title: "Candidato a Deputado Federal",
     text: "Do quartel para Brasília. Missão: proteger o povo capixaba e reconstruir um Brasil seguro. A candidatura é a continuação natural de uma vida inteira dedicada ao serviço, à lei e à proteção das pessoas.",
   },
 ];
@@ -142,7 +142,7 @@ import tallesPhoto from "@/assets/talles-batista.jpg";
 export const LIDERES_NACIONAIS = [
   {
     nome: "Renan Santos",
-    cargo: "Pré-candidato à Presidência",
+    cargo: "Candidato à Presidência",
     sigla: "RS",
     photo: renanPhoto,
     socials: [
@@ -153,7 +153,7 @@ export const LIDERES_NACIONAIS = [
   },
   {
     nome: "Breno Barcelos",
-    cargo: "Pré-candidato ao Governo do ES",
+    cargo: "Candidato ao Governo do ES",
     sigla: "BB",
     photo: brenoPhoto,
     socials: [
