@@ -145,6 +145,13 @@
   }
   .animate-pulse-dot { animation: pulseDot 2s ease-in-out infinite; }
 
+  /* CTA glow pulse — attention-grabbing without fading text */
+  @keyframes ctaPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(196, 58, 42, 0.55); }
+    50% { box-shadow: 0 0 0 8px rgba(196, 58, 42, 0); }
+  }
+  .animate-cta-pulse { animation: ctaPulse 1.8s ease-in-out infinite; }
+
   /* Top border hover */
   .hover-bar {
     position: relative;

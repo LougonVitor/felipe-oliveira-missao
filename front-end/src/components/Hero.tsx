@@ -1,12 +1,12 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
-import { ArrowDown } from "lucide-react";
+import { ArrowDown, HeartHandshake } from "lucide-react";
 import candidate from "@/assets/candidate.jpg";
 import { CANDIDATE } from "@/lib/content";
 
 const TICKER_ITEMS = [
   "MISSÃO", "SEGURANÇA", "SOBERANIA", "FAMÍLIA",
-  "TRABALHO", "BRASIL", "ESPÍRITO SANTO", "HONRA",
+  "TRABALHO", "BRASIL", "ESPÍRITO SANTO", "HONRA", "VOTE 1411",
 ];
 
 export default function Hero() {
@@ -114,16 +114,25 @@ export default function Hero() {
             >
               <button
                 onClick={() => scrollTo("propostas")}
-                className="font-display font-bold text-[11px] uppercase tracking-[0.2em] bg-[var(--yellow)] text-[var(--black)] px-6 py-3 hover:bg-white transition-colors clip-corner"
+                className="font-display font-bold text-[13px] uppercase tracking-[0.2em] bg-[var(--yellow)] text-[var(--black)] px-8 py-4 hover:bg-white transition-colors clip-corner"
               >
                 Ver Propostas →
               </button>
               <button
                 onClick={() => scrollTo("missao")}
-                className="font-display font-bold text-[11px] uppercase tracking-[0.2em] border border-white/25 text-white px-6 py-3 hover:border-[var(--yellow)] hover:text-[var(--yellow)] transition-colors"
+                className="font-display font-bold text-[13px] uppercase tracking-[0.2em] border border-white/25 text-white px-8 py-4 hover:border-[var(--yellow)] hover:text-[var(--yellow)] transition-colors"
               >
                 Conheça a Missão
               </button>
+              <a
+                href="https://apoiar.me/bombeirooliveira"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative inline-flex items-center gap-2 font-display font-black text-[13px] uppercase tracking-[0.2em] bg-[var(--red)] text-white px-8 py-4 hover:bg-[var(--yellow)] hover:text-[var(--black)] transition-colors clip-corner animate-cta-pulse"
+              >
+                <HeartHandshake size={17} className="shrink-0" />
+                Apoie a Campanha
+              </a>
             </motion.div>
 
             {/* Stats */}
@@ -158,7 +167,7 @@ export default function Hero() {
                 #BombeiroOliveira · {CANDIDATE.party}
               </div>
               <div className="absolute top-4 right-[-12px] bg-[var(--red)] text-white font-display font-black text-[10px] uppercase tracking-[0.18em] px-3 py-1.5 z-20">
-                Candidato a Dep. Federal · ES
+                Candidato a Dep. Federal · ES · 1411
               </div>
             </div>
           </motion.div>

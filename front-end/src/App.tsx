@@ -6,6 +6,7 @@ import Proposals from "@/components/Proposals";
 import PartyMission from "@/components/PartyMission";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import VoteWidget from "@/components/VoteWidget";
 
 export default function App() {
   return (
@@ -20,6 +21,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <VoteWidget />
     </>
   );
 }
