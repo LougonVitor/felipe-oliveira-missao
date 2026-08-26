@@ -57,12 +57,14 @@ export default function Navbar() {
         </ul>
 
         {/* Desktop CTA */}
-        <button
-          onClick={() => scrollTo("contato")}
+        <a
+          href="https://apoiar.me/bombeirooliveira"
+          target="_blank"
+          rel="noopener noreferrer"
           className="hidden md:block text-[11px] font-bold tracking-[0.18em] uppercase bg-[var(--yellow)] text-[var(--black)] px-5 py-2 hover:opacity-85 transition-opacity"
         >
           Apoiar
-        </button>
+        </a>
 
         {/* Mobile hamburger */}
         <button
@@ -86,12 +88,14 @@ export default function Navbar() {
               {l.label}
             </button>
           ))}
-          <button
-            onClick={() => scrollTo("contato")}
+          <a
+            href="https://apoiar.me/bombeirooliveira"
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-4 font-display font-black text-[13px] uppercase tracking-[0.2em] bg-[var(--yellow)] text-[var(--black)] px-10 py-4"
           >
             Apoiar
-          </button>
+          </a>
         </div>
       )}
     </>

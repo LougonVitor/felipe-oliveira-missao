@@ -1,19 +1,16 @@
 import { motion } from "framer-motion";
-import { Instagram, Youtube, Twitter } from "lucide-react";
+import { Instagram, Youtube, Twitter, Facebook } from "lucide-react";
 import { CANDIDATE } from "@/lib/content";
 
 const SOCIALS = [
-  { name: "Instagram", handle: "@sgt_bm_oliveira", href: CANDIDATE.socials.instagram, icon: <Instagram size={18} /> },
-  { name: "X (Twitter)", handle: "@FelipeOliSant", href: CANDIDATE.socials.x, icon: <Twitter size={18} /> },
+  { name: "Instagram", handle: "@bombeiro_oliveira14", href: CANDIDATE.socials.instagram, icon: <Instagram size={18} /> },
+  { name: "X (Twitter)", handle: "@bm_oliveira14", href: CANDIDATE.socials.x, icon: <Twitter size={18} /> },
   {
-    name: "TikTok", handle: "@sgt_bm_oliveira", href: CANDIDATE.socials.tiktok,
+    name: "TikTok", handle: "@bombeiro_oliveira14", href: CANDIDATE.socials.tiktok,
     icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" /></svg>,
   },
-  { name: "YouTube", handle: "@SGT_BM_OLIVEIRA", href: CANDIDATE.socials.youtube, icon: <Youtube size={18} /> },
-  {
-    name: "Kwai", handle: "@honlf406", href: CANDIDATE.socials.kwai,
-    icon: <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10" /><polygon points="10 8 16 12 10 16 10 8" /></svg>,
-  },
+  { name: "YouTube", handle: "@Bombeiro_Oliveira14", href: CANDIDATE.socials.youtube, icon: <Youtube size={18} /> },
+  { name: "Facebook", handle: "Bombeiro Oliveira", href: CANDIDATE.socials.facebook, icon: <Facebook size={18} /> },
 ];
 
 export default function Contact() {
@@ -82,7 +79,7 @@ export default function Contact() {
             <span style={{ color: "var(--yellow)" }}>está pronto para defender o Brasil."</span>
           </p>
           <a
-            href={CANDIDATE.socials.instagram}
+            href="https://apoiar.me/bombeirooliveira"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block font-display font-bold text-[12px] uppercase tracking-[0.2em] bg-[var(--yellow)] text-[var(--black)] px-10 py-4 hover:bg-white transition-colors clip-corner"

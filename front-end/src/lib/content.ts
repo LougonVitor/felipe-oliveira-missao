@@ -13,11 +13,11 @@ export const CANDIDATE = {
   intro:
     "Brasília precisa ouvir quem conhece os problemas de perto, que tem experiência real para enfrentar desafios reais. Representar não é ocupar um cargo. É cumprir uma missão.",
   socials: {
-    instagram: "https://www.instagram.com/sgt_bm_oliveira/",
-    x: "https://x.com/FelipeOliSant",
-    tiktok: "https://www.tiktok.com/@sgt_bm_oliveira",
-    kwai: "https://www.kwai.com/@honlf406",
-    youtube: "https://www.youtube.com/@SGT_BM_OLIVEIRA",
+    instagram: "https://www.instagram.com/bombeiro_oliveira14?igsi=MWk0cWNiYWR3amw4Mw==",
+    x: "https://x.com/bm_oliveira14",
+    tiktok: "https://www.tiktok.com/@bombeiro_oliveira14?_r=1&_t=ZS-994BUrWEfUw",
+    facebook: "https://www.facebook.com/share/1ZVtdTEhNB/",
+    youtube: "https://www.youtube.com/@Bombeiro_Oliveira14",
   },
 };
 
